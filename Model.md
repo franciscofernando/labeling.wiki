@@ -1,4 +1,3 @@
-# Model
 ### model.export(nombreDelEnv, datosPublicos, datosPrivados)
 "export" es el método para inicializar el modelo por medio de el nombre del "env"
 
